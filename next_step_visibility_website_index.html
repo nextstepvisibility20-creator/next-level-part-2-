@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Next Step Visibility — Get More 5-Star Reviews</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <meta name="description" content="Next Step Visibility helps local businesses collect more 5-star reviews using QR codes, text reminders, and smart follow-ups.">
+  <style>
+    :root{--accent:#0f62fe;--dark:#0b1320;--muted:#6b7280;--card:#ffffff}
+    *{box-sizing:border-box}
+    body{font-family:'Inter',sans-serif;margin:0;background:#f6f8fb;color:var(--dark)}
+    .container{max-width:1000px;margin:0 auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .logo{font-weight:800;color:var(--dark);letter-spacing:-0.4px}
+    .btn-primary{background:var(--accent);color:white;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr;gap:22px;align-items:center;padding:42px 0}
+    .hero h1{font-size:clamp(26px,4vw,40px);margin:0 0 8px}
+    .sub{color:var(--muted);line-height:1.5}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:18px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 16px rgba(12,22,36,0.06)}
+    .steps{display:flex;flex-direction:column;gap:12px;margin-top:20px}
+    .step{display:flex;gap:12px;align-items:flex-start}
+    .step .num{background:var(--accent);color:white;width:38px;height:38px;border-radius:10px;display:grid;place-items:center;font-weight:700}
+    .pricing{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:32px 0}
+    .price{border-radius:12px;padding:18px;background:white;box-shadow:0 6px 16px rgba(12,22,36,0.06)}
+    form{display:grid;gap:10px;margin-top:12px}
+    input,textarea{padding:12px;border-radius:8px;border:1px solid #e6e9ef;font-size:15px}
+    footer{border-top:1px solid #e6e9ef;margin-top:32px;padding:18px 0;color:var(--muted);font-size:14px;text-align:center}
+    @media(min-width:900px){.hero{grid-template-columns:1fr 400px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">Next Step <span style="color:var(--accent)">Visibility</span></div>
+      <a href="#contact" class="btn-primary">Free Demo</a>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>Get More 5-Star Reviews — Without Chasing Customers</h1>
+        <p class="sub">We help local businesses collect more positive reviews with QR code review cards, text reminders, and simple follow-ups — so you can grow trust and attract more customers.</p>
+        <div class="cards">
+          <div class="card"><strong>QR Code Review Cards</strong><div class="sub">Custom cards your customers can scan instantly.</div></div>
+          <div class="card"><strong>Automated Follow-Ups</strong><div class="sub">Texts & emails that politely ask for reviews.</div></div>
+          <div class="card"><strong>Review Tracking</strong><div class="sub">See all new reviews in one place.</div></div>
+        </div>
+      </div>
+      <aside class="card">
+        <h3>Book Your Free Demo</h3>
+        <p class="sub">See how our QR review system works in just 10 minutes.</p>
+        <form action="mailto:derrickgeorge140@gmail.com" method="post" enctype="text/plain">
+          <input type="text" name="name" placeholder="Your name" required>
+          <input type="email" name="email" placeholder="Email" required>
+          <input type="text" name="business" placeholder="Business name/service area">
+          <button class="btn-primary" type="submit">Request Demo</button>
+        </form>
+      </aside>
+    </section>
+
+    <section>
+      <h2>How It Works</h2>
+      <div class="steps">
+        <div class="step"><div class="num">1</div><div><strong>We design your QR review card</strong><div class="sub">Branded and linked directly to your Google review page.</div></div></div>
+        <div class="step"><div class="num">2</div><div><strong>Your customers scan & leave reviews</strong><div class="sub">Quick, simple, and no login hassles.</div></div></div>
+        <div class="step"><div class="num">3</div><div><strong>Automated follow-up reminders</strong><div class="sub">Texts or emails go out to those who forget.</div></div></div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2>Packages</h2>
+      <div class="pricing">
+        <div class="price">
+          <h3>Starter</h3>
+          <p class="sub">Perfect for testing the waters</p>
+          <p style="font-weight:700;margin:12px 0">$99</p>
+          <ul class="sub">
+            <li>Custom QR review card design</li>
+            <li>Direct review link setup</li>
+          </ul>
+        </div>
+        <div class="price">
+          <h3>Pro</h3>
+          <p class="sub">For steady review growth</p>
+          <p style="font-weight:700;margin:12px 0">$199</p>
+          <ul class="sub">
+            <li>Everything in Starter</li>
+            <li>Automated text/email follow-ups</li>
+            <li>Basic review tracking dashboard</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Ready to Grow Your Reviews?</h2>
+      <p class="sub">Book your free demo today.</p>
+      <form action="mailto:derrickgeorge140@gmail.com" method="post" enctype="text/plain">
+        <input type="text" name="name" placeholder="Name" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <textarea name="message" rows="4" placeholder="Tell us about your business"></textarea>
+        <button class="btn-primary" type="submit">Send Request</button>
+      </form>
+    </section>
+
+    <footer>
+      © Next Step Visibility — Helping local businesses shine online
+    </footer>
+  </div>
+</body>
+</html>
